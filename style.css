@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 400px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+#word {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  font-size: 18px;
+  border: 2px solid #333;
+  border-radius: 6px;
+  outline: none;
+}
+
+.hidden {
+  display: none;
+}
+
+#end-message {
+  margin-top: 20px;
+}
+

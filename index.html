@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+    <h1>Yozing</h1>
+    <div class="info">
+      <div>Vaqt: <span id="time">30</span>s</div>
+      <div>Ball: <span id="score">0</span></div>
+    </div>
+    <div class="game">
+      <p id="word">boshlash</p>
+      <input type="text" id="input" autocomplete="off" autofocus  placeholder="So'zni yozing..."/>
+    </div>
+    <div id="end-message" class="hidden">
+      <h2>O'yin Tugadi</h2>
+      <p>Sizning Natijangiz: <span id="final-score">0</span></p>
+      <button id="restart-btn">Qaytadan boshlang</button>
+    </div>
+  </div>
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
